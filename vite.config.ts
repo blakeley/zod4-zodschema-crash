@@ -1,0 +1,8 @@
+import { qwikRouter } from "@qwik.dev/router/vite";
+import { qwikVite } from "@qwik.dev/core/optimizer";
+import { defineConfig } from "vite";
+
+export default defineConfig({
+  plugins: [qwikRouter(), qwikVite()],
+  server: { port: 5805 },
+});
